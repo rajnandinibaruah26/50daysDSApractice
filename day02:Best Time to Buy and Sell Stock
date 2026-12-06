@@ -1,0 +1,6 @@
+def max_profit(prices):
+    min_price = float("inf")
+for price in prices:
+        min_price = min(min_price, price)
+        best = max(best, price - min_price)
+    return best
