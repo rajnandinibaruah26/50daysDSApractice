@@ -2,7 +2,7 @@
 
 A structured 50-day Data Structures and Algorithms repository in **Python**, organized by topic from Arrays and Strings through Trees, Graphs, and Dynamic Programming.
 
-## Progress Tracker (50 / 50)
+## Progress Tracker (03 / 50)
 
 | Day | Problem | Topic |
 | :---: | :--- | :--- |
