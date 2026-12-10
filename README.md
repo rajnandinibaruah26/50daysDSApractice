@@ -2,7 +2,7 @@
 
 A structured 50-day Data Structures and Algorithms repository in **Python**, organized by topic from Arrays and Strings through Trees, Graphs, and Dynamic Programming.
 
-## Progress Tracker (04 / 50)
+## Progress Tracker (05 / 50)
 
 | Day | Problem | Topic |
 | :---: | :--- | :--- |
@@ -10,3 +10,4 @@ A structured 50-day Data Structures and Algorithms repository in **Python**, org
 | Day 02 | Best Time to Buy and Sell Stock | Arrays |
 | Day 03 | Contains Duplicate | Arrays |
 | Day 04 | Maximum Subarray (Kadane's Algorithm) | Arrays |
+| Day 05 | Move Zeroes | Arrays |
