@@ -11,3 +11,4 @@ A structured 50-day Data Structures and Algorithms repository in **Python**, org
 | Day 03 | Contains Duplicate | Arrays |
 | Day 04 | Maximum Subarray (Kadane's Algorithm) | Arrays |
 | Day 05 | Move Zeroes | Arrays |
+| Day 06 | Merge Sorted Array | Arrays |
