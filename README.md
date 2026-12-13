@@ -12,3 +12,4 @@ A structured 50-day Data Structures and Algorithms repository in **Python**, org
 | Day 04 | Maximum Subarray (Kadane's Algorithm) | Arrays |
 | Day 05 | Move Zeroes | Arrays |
 | Day 06 | Merge Sorted Array | Arrays |
+| Day 07 | Product of Array Except Self | Arrays |
