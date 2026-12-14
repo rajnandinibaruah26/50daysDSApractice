@@ -2,7 +2,7 @@
 
 A structured 50-day Data Structures and Algorithms repository in **Python**, organized by topic from Arrays and Strings through Trees, Graphs, and Dynamic Programming.
 
-## Progress Tracker (05 / 50)
+## Progress Tracker (08 / 50)
 
 | Day | Problem | Topic |
 | :---: | :--- | :--- |
@@ -13,3 +13,4 @@ A structured 50-day Data Structures and Algorithms repository in **Python**, org
 | Day 05 | Move Zeroes | Arrays |
 | Day 06 | Merge Sorted Array | Arrays |
 | Day 07 | Product of Array Except Self | Arrays |
+| Day 08 | Rotate Array | Arrays |
