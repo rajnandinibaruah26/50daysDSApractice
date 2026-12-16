@@ -2,7 +2,7 @@
 
 A structured 50-day Data Structures and Algorithms repository in **Python**, organized by topic from Arrays and Strings through Trees, Graphs, and Dynamic Programming.
 
-## Progress Tracker (08 / 50)
+## Progress Tracker (09 / 50)
 
 | Day | Problem | Topic |
 | :---: | :--- | :--- |
@@ -14,3 +14,4 @@ A structured 50-day Data Structures and Algorithms repository in **Python**, org
 | Day 06 | Merge Sorted Array | Arrays |
 | Day 07 | Product of Array Except Self | Arrays |
 | Day 08 | Rotate Array | Arrays |
+| Day 09 | Valid Palindrome | Strings |
